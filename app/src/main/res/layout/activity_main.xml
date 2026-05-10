@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/background">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🤖 Minecraft Bot APK"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/accent"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Connection Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/section_bg"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📡 Server Connection"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/server_ip"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:hint="Server IP"
+            android:inputType="text"
+            android:background="@drawable/input_bg"
+            android:padding="10dp"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_secondary"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/server_port"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:hint="Port (25565)"
+            android:inputType="number"
+            android:background="@drawable/input_bg"
+            android:padding="10dp"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_secondary"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/username"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:hint="Bot Username"
+            android:inputType="text"
+            android:background="@drawable/input_bg"
+            android:padding="10dp"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_secondary"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:spacing="8dp">
+
+            <Button
+                android:id="@+id/connect_btn"
+                android:layout_width="0dp"
+                android:layout_height="45dp"
+                android:layout_weight="1"
+                android:text="CONNECT"
+                android:textColor="@color/white"
+                android:background="@drawable/button_connect"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/disconnect_btn"
+                android:layout_width="0dp"
+                android:layout_height="45dp"
+                android:layout_weight="1"
+                android:text="DISCONNECT"
+                android:textColor="@color/white"
+                android:background="@drawable/button_disconnect"
+                android:enabled="false"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Main Menu Buttons -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎮 Menu Utama"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="8dp" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:rowCount="3"
+        android:spacing="8dp"
+        android:layout_marginBottom="12dp">
+
+        <Button
+            android:id="@+id/tpa_btn"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_columnWeight="1"
+            android:text="📍 TPA"
+            android:textSize="12sp"
+            android:textColor="@color/white"
+            android:background="@drawable/button_action"
+            android:enabled="false" />
+
+        <Button
+            android:id="@+id/msg_btn"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_columnWeight="1"
+            android:text="💌 MSG"
+            android:textSize="12sp"
+            android:textColor="@color/white"
+            android:background="@drawable/button_action"
+            android:enabled="false" />
+
+        <Button
+            android:id="@+id/follow_btn"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_columnWeight="1"
+            android:text="👣 FOLLOW"
+            android:textSize="12sp"
+            android:textColor="@color/white"
+            android:background="@drawable/button_action"
+            android:enabled="false" />
+
+        <Button
+            android:id="@+id/accept_tpa_btn"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_columnWeight="1"
+            android:text="✅ ACCEPT"
+            android:textSize="12sp"
+            android:textColor="@color/white"
+            android:background="@drawable/button_action"
+            android:enabled="false" />
+
+        <Button
+            android:id="@+id/deny_tpa_btn"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_columnWeight="1"
+            android:text="❌ DENY"
+            android:textSize="12sp"
+            android:textColor="@color/white"
+            android:background="@drawable/button_danger"
+            android:enabled="false" />
+    </GridLayout>
+
+    <!-- Utility Buttons -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⚙️ Utility"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="8dp" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:rowCount="2"
+        android:spacing="8dp"
+        android:layout_marginBottom="12dp">
+
+        <Button
+            android:id="@+id/inventory_btn"
+            android:layout_width="0dp"
+            android:layout_height="45dp"
+            android:layout_columnWeight="1"
+            android:text="📦 INVENTORY"
+            android:textSize="11sp"
+            android:textColor="@color/white"
+            android:background="@drawable/button_action"
+            android:enabled="false" />
+
+        <Button
+            android:id="@+id/location_btn"
+            android:layout_width="0dp"
+            android:layout_height="45dp"
+            android:layout_columnWeight="1"
+            android:text="🗺️ LOCATION"
+            android:textSize="11sp"
+            android:textColor="@color/white"
+            android:background="@drawable/button_action"
+            android:enabled="false" />
+
+        <Button
+            android:id="@+id/status_btn"
+            android:layout_width="0dp"
+            android:layout_height="45dp"
+            android:layout_columnWeight="1"
+            android:text="❤️ STATUS"
+            android:textSize="11sp"
+            android:textColor="@color/white"
+            android:background="@drawable/button_action"
+            android:enabled="false" />
+
+        <Button
+            android:id="@+id/players_btn"
+            android:layout_width="0dp"
+            android:layout_height="45dp"
+            android:layout_columnWeight="1"
+            android:text="👥 PLAYERS"
+            android:textSize="11sp"
+            android:textColor="@color/white"
+            android:background="@drawable/button_action"
+            android:enabled="false" />
+    </GridLayout>
+
+    <!-- Log View -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📝 Activity Log"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/log_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@drawable/log_bg"
+        android:padding="10dp"
+        android:textColor="@color/text_secondary"
+        android:textSize="11sp"
+        android:scrollbars="vertical"
+        android:text="Bot ready...
+" />
+</LinearLayout>
